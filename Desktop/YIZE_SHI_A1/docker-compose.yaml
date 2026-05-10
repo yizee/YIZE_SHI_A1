@@ -1,0 +1,9 @@
+services:
+  mle-assignment1:
+    build: .
+    container_name: yize_shi_a1
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/app
+    working_dir: /app

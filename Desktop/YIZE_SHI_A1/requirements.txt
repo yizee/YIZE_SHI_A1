@@ -1,0 +1,5 @@
+pandas
+numpy
+pyspark==3.5.1
+pyarrow
+jupyterlab
